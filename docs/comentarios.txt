@@ -1,0 +1,48 @@
+Nós já aprendemos a usar Selenium em algumas abordagens:
+- Gravação e execução com o Selenium IDE
+- Adaptar a gravação com o Selenium WebDriver
+- Criar nosso proprio script simples por programação
+
+Em um projeto simples, cada teste é um arquivo
+
+Agora vamos aprender abordagens uteis em projetos com vida util maior:
+
+Projeto utilizando a abordagem BDD (Behavior Driven Development)
+-Desenvolvimento Direcionado por comportamento
+--> Foco do BDD é  melhorar a comunicação do tiime
+--> Usar um plugin / framework chamado Cucumber (Pepino)
+--> Seguir a sintaxe Gherkin (picles de pepino)
+
+Um teste será composto por dois arquivos:
+- arquivo de negocio, escrito em Gherking (.feature)
+- arquivos de automação, que faz referencia ao .feature (.java)
+
+Projeto utilizando a abordagem Page Objects / Page Factory
+- Pode usar ou não BDD
+--> Foco na manutanção e reaproveitamento de longo prazo
+--> Útil para projetos com ciclo de vida de Desenvolvimento de software (CVDS/SDLC)
+
+Um teste vão ser varios arquivos...
+- um arquivo de mapeamento para cada página ou região da página (*Page.java)
+- um arquivo de CommonPage para tudo o há em comum nos mapeamentos
+- um arquivo chamado base para definir o selenium que vai ser compartilhado
+- pode ter um arquivo de negocio, escrito em Gherking (.feature)
+- um arquivo de automação, que faz referencia ao .feature (.java) e ao mapeamento 
+por projeto:
+- um arquivo de hooks (before e after centralizados)
+- um arquivo runner (executar o teste / maestro)
+
+
+
+Sobre Drivers de Navegador
+- Um Driver é um controlador que fica entre o Selenium e o Browser
+- Existem pelo menos 9 formas diferentes de organizar e configurar o Driver
+As principais:
+- Usar a biblioteca WebDriverManager (atualização automatica)
+- Baixar o driver manualmente para dentro do projeto
+  - Fácil de levar para outro computador (levar para viagem)
+  - Ruim porque quando tem atualização precisa adicionar em todos os projetos
+- Baixar o driver manualmente para uma pasta comum do computador
+  - Atualiza o driver em uma pasta, atualizou para todos os projetos
+  - Precisa ter uma pasta no computador e apontar nas variaveis de ambiente
+    (depende da configuração da máquina para executar)
