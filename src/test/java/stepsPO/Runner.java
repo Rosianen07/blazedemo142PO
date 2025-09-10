@@ -8,8 +8,8 @@ import io.cucumber.junit.CucumberOptions;
 @RunWith(Cucumber.class)
 @CucumberOptions(
     features =  { "src/test/resources/featuresPO" },    // caminho para suas features
-    glue =      { "stepsPO" },                          // caminho para a automação
-    dryRun = false,                                     // Exibição do log
+    glue =      { "stepsPO" },                          // caminho para a automação, onde esta a automação
+    dryRun = false,                                     // Exibição do log, exibir ou não
     monochrome = true                                   // Detalhes do log
 )
 public class Runner {
